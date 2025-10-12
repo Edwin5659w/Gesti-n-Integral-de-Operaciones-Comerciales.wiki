@@ -1,10 +1,8 @@
-| ID | Rol | Necesidad | Beneficio |
-|----|-----|------------|------------|
-| **HU01** | Administrador | Registrar y asignar roles a nuevos usuarios del sistema | Controlar el acceso y las funciones de cada área |
-| **HU02** | Usuario (cualquier rol) | Iniciar sesión con mis credenciales | Acceder solo a las funciones permitidas según mi rol |
-| **HU03** | Vendedor | Registrar pedidos directamente en el sistema central | Evitar errores y duplicación de datos |
-| **HU04** | Vendedor | Obtener validación automática del stock al registrar pedidos | Confirmar pedidos rápidamente y sin errores |
-| **HU05** | Bodega | Visualizar los pedidos pendientes de despacho | Preparar entregas con mayor rapidez y precisión |
-| **HU06** | Contabilidad | Registrar pagos de facturas desde el sistema | Mantener coherencia entre ventas y pagos |
-| **HU07** | Gerente | Consultar métricas consolidadas de ventas, inventario y clientes | Tomar decisiones basadas en información confiable |
-| **HU08** | Cliente | Que mis pedidos sean confirmados y facturados correctamente | Recibir mis productos sin demoras ni confusiones |
+| ID | Rol | Acción o Necesidad | Beneficio u Objetivo |
+|----|-----|--------------------|----------------------|
+| **HU01** | Vendedor | registrar un pedido directamente en el sistema | reducir errores y tiempo en el proceso de venta. |
+| **HU02** | Vendedor | conocer la disponibilidad del producto en el momento | confirmar rápidamente los pedidos al cliente. |
+| **HU03** | Bodega | consultar pedidos pendientes desde el sistema | preparar despachos sin depender de hojas de cálculo. |
+| **HU04** | Contabilidad | registrar los pagos de facturas | mantener actualizada la información de ingresos. |
+| **HU05** | Gerencia | ver reportes básicos de ventas y stock | tomar decisiones rápidas basadas en información actualizada. |
+| **HU06** | Administrador | registrar y gestionar usuarios del sistema | controlar el acceso y la responsabilidad de cada área. |

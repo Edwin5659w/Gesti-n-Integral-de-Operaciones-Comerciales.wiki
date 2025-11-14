@@ -155,37 +155,18 @@ La vista de contexto muestra los actores externos y cómo interactúan con el si
 ## 10. Endpoints API
 
 **Clientes:**
-- `POST /api/clients` — Crear cliente
-- `GET /api/clients` — Listar clientes
-- `GET /api/clients/:id` — Obtener cliente por ID
-- `PUT /api/clients/:id` — Actualizar cliente
+- `POST /api/v1/clients` — Crear cliente
+- `GET /api/v1/clients` — Listar clientes
+- `GET /api/v1/clients/:id` — Obtener cliente por ID
+- `PUT /api/v1/clients/:id` — Actualizar cliente
 
 **Productos:**
-- `POST /api/products` — Crear producto
-- `GET /api/products` — Listar productos
-- `GET /api/products/:id` — Obtener producto por ID
-- `PUT /api/products/:id` — Actualizar producto
+- `POST /api/v1/products` — Crear producto
+- `GET /api/v1/products` — Listar productos
+- `GET /api/v1/products/:id` — Obtener producto por ID
+- `PUT /api/v1/products/:id` — Actualizar producto
 
 **Ventas:**
-- `POST /api/sales` — Registrar venta
-- `GET /api/sales` — Listar ventas
-- `GET /api/sales/:id` — Obtener detalle de venta
-
----
-
-## 11. Próximos Pasos (Roadmap)
-
-**Sprint 2:**
-- [ ] Implementar autenticación JWT.
-- [ ] Crear entidades User y Role.
-- [ ] Middleware de autorización por rol.
-
-**Sprint 3:**
-- [ ] Tabla de auditoría (audit_logs).
-- [ ] Endpoints de facturación y pagos.
-- [ ] Reportes simples (ventas por rango, inventario por categoría).
-
-**Sprint 4:**
-- [ ] Tests unitarios e integración.
-- [ ] CI/CD (GitHub Actions).
-- [ ] Migración a PostgreSQL.
+- `POST /api/v1/sales` — Registrar venta
+- `GET /api/v1/sales` — Listar ventas
+- `GET /api/v1/sales/:id` — Obtener detalle de venta

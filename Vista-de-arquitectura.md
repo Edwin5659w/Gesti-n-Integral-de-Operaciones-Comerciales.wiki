@@ -93,7 +93,101 @@ La vista de contexto muestra los actores externos y cómo interactúan con el si
 ---
 
 ## 6. Estructura de Carpetas del Proyecto
-
+```
+.
+|-- README.md
+|-- node_modules
+|-- database.sqlite
+|-- dist
+|   |-- api
+|   |   |-- controllers
+|   |   |   |-- clienteController.js
+|   |   |   |-- productoController.js
+|   |   |   `-- ventaController.js
+|   |   |-- middlewares
+|   |   |   `-- validation.js
+|   |   `-- routes
+|   |       |-- cliente.routes.js
+|   |       |-- producto.routes.js
+|   |       `-- venta.routes.js
+|   |-- app.js
+|   |-- config
+|   |   `-- database.js
+|   |-- domain
+|   |   |-- entities
+|   |   |   |-- Cliente.js
+|   |   |   |-- Producto.js
+|   |   |   `-- Venta.js
+|   |   `-- interfaces
+|   |       `-- repositories
+|   |           |-- IClienteRepository.js
+|   |           |-- IProductoRepository.js
+|   |           `-- IVentaRepository.js
+|   `-- infrastructure
+|       `-- persistence
+|           |-- repositories
+|           |   |-- ClienteRepository.js
+|           |   |-- ProductoRepository.js
+|           |   `-- VentaRepository.js
+|           `-- services
+|               |-- ClienteService.js
+|               |-- ProductoService.js
+|               `-- VentaService.js
+|-- docs
+|   `-- arquitectura
+|       |-- C4
+|       |   `-- contexto.puml
+|       |-- diagramas
+|       |   |-- casos-uso.puml
+|       |   |-- despliegue.puml
+|       |   `-- erd.puml
+|       `-- postman
+|           `-- gestion-comercial.postman_collection.json
+|-- package-lock.json
+|-- package.json
+|-- src
+|   |-- api
+|   |   |-- controllers
+|   |   |   |-- clienteController.ts
+|   |   |   |-- productoController.ts
+|   |   |   `-- ventaController.ts
+|   |   |-- middlewares
+|   |   |   `-- validation.ts
+|   |   `-- routes
+|   |       |-- cliente.routes.ts
+|   |       |-- producto.routes.ts
+|   |       `-- venta.routes.ts
+|   |-- app.ts
+|   |-- config
+|   |   `-- database.ts
+|   |-- domain
+|   |   |-- entities
+|   |   |   |-- Cliente.ts
+|   |   |   |-- Producto.ts
+|   |   |   `-- Venta.ts
+|   |   `-- interfaces
+|   |       `-- repositories
+|   |           |-- IClienteRepository.ts
+|   |           |-- IProductoRepository.ts
+|   |           `-- IVentaRepository.ts
+|   |-- infrastructure
+|   |   `-- persistence
+|   |       |-- repositories
+|   |       |   |-- ClienteRepository.ts
+|   |       |   |-- ProductoRepository.ts
+|   |       |   `-- VentaRepository.ts
+|   |       `-- services
+|   |           |-- ClienteService.ts
+|   |           |-- ProductoService.ts
+|   |           `-- VentaService.ts
+|   `-- shared
+|       |-- types
+|       `-- utils
+|-- tests
+|   |-- integration
+|   `-- unit
+`-- tsconfig.json
+```
 ---
 
 ## 7. Decisiones Arquitectónicas

@@ -1,3 +1,6 @@
+Este proyecto implementa un sistema de microservicios para la gestión integral de **clientes, productos/inventario** y **ventas**. Cada microservicio expone endpoints REST y se comunica con los demás únicamente mediante llamadas HTTP, garantizando independencia de bases de datos y escalabilidad. La infraestructura se orquesta con **Docker Compose** y se expone a través de un **API Gateway (Nginx)**.
+
+
 El proyecto consiste en el desarrollo de un sistema centralizado para la gestión de pedidos, inventario y facturación, destinado a reemplazar procesos manuales e ineficientes que actualmente generan inconsistencias y pérdida de información.  
 
 La solución deberá ser **autónoma, ligera y portable**, diseñada bajo una arquitectura modular que garantice la **consistencia de datos, trazabilidad básica y mantenibilidad**.  
